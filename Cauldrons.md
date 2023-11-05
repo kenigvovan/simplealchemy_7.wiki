@@ -1,4 +1,4 @@
-Cauldrons:
+Cauldrons:<br>
 tier 1: copper <br>
 tier 2: tin/black bronze<br>
 tier 3: iron/meteoric iron<br>
