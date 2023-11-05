@@ -8,5 +8,5 @@ tier 4: steel
 <details> 
 <summary>Cauldron recipe</summary>
 
-<img src="https://github.com/kenigvovan/simplealchemy_7/assets/37613808/ee768a4b-aa76-4a9e-80fa-d32cdab995bd.png"  width="300" height="300">
+<img src="https://github.com/kenigvovan/simplealchemy_7/assets/37613808/ee768a4b-aa76-4a9e-80fa-d32cdab995bd.png"  width="300" height="270">
 </details>
