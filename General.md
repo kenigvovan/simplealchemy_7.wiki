@@ -12,5 +12,5 @@ All of them can be found in potion recipes book, an ingredient list, a temperatu
 <details> 
 <summary>Potion recipes book</summary>
 
-<img src="https://github.com/kenigvovan/CANJewelry/assets/37613808/37613808/c0e09355-749b-4903-9cf8-6dbf8fd7f18f.png"  width="300" height="260">
+<img src="https://github.com/kenigvovan/simplealchemy_7/assets/37613808/e2b0741a-fc7e-42f5-8530-01bc21c01fe.png"  width="300" height="260">
 </details>
