@@ -7,6 +7,6 @@ Currently available potions (with recipes):
 * walkspeed
 * strengthmelee
 
-All of them can be found in potion recipes book, ingredient list, temperature, minimum potion cauldron tier.
+All of them can be found in potion recipes book, an ingredient list, a temperature, a minimum potion cauldron tier.
 
 
